@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "1782153902278",
+      "username": "kristian",
+      "password": "$2b$10$LUsRFtlTKplqUY5OVlAKz.hOL0b5q8cTxxKFbDO.nB4hgIXlaDmAW"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1782153931436",
+      "userId": "1782153902278",
+      "title": "New task 2",
+      "description": "Task desc 2",
+      "completed": true,
+      "createdAt": "2026-06-22T18:45:31.436Z"
+    }
+  ]
+}

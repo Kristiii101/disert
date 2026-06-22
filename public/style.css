@@ -1,4 +1,11 @@
-/* Add any custom CSS here. Bootstrap is already handling the main layout. */
 body {
     font-family: system-ui, -apple-system, sans-serif;
+}
+
+.task-item {
+    transition: opacity 0.2s;
+}
+
+.task-item.border-success {
+    background-color: #f8fff8;
 }
